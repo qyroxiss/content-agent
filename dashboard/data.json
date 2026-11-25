@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24T14:10:26.334Z",
+  "generatedAt": "2026-11-25T13:23:24.493Z",
   "source": "apify/instagram-scraper (own account: manual fallback — Instagram blocks scraper access to this small account)",
   "own": {
     "handle": "quietlystrange09",
@@ -189,7 +189,7 @@
     {
       "handle": "kurzgesagt",
       "fullName": "Kurzgesagt - In a nutshell",
-      "followers": 1611319,
+      "followers": 1611123,
       "following": 691,
       "postsCount": 2373,
       "bio": "Sciency videos made with love, a lot of time and after effects.\nLinks to our videos, shop, website & more:",
@@ -200,8 +200,8 @@
           "type": "Sidecar",
           "caption": "The Black Hole Week Deals are here! 🖤✨\nDon’t miss out: Save up to 60% on your favorite products before the black hole devours them. \nClick on the link in our bio and get them while you still can!",
           "hashtags": [],
-          "likes": 850,
-          "comments": 4,
+          "likes": 958,
+          "comments": 5,
           "views": null,
           "timestamp": "2026-11-23T15:02:05.000Z"
         },
@@ -211,8 +211,8 @@
           "type": "Video",
           "caption": "If you averaged all 8 billion people together, what would you get? Meet the world’s most average person: where he lives, what he earns, what he eats, and how he’ll change over the next century.",
           "hashtags": [],
-          "likes": 23915,
-          "comments": 143,
+          "likes": 24668,
+          "comments": 147,
           "views": null,
           "timestamp": "2026-11-22T15:01:36.000Z"
         },
@@ -222,8 +222,8 @@
           "type": "Video",
           "caption": "Why does fentanyl feel so good, how exactly does it affect the body, and why is quitting it so difficult?",
           "hashtags": [],
-          "likes": 6131,
-          "comments": 66,
+          "likes": 6182,
+          "comments": 67,
           "views": null,
           "timestamp": "2026-11-15T15:01:47.000Z"
         },
@@ -233,8 +233,8 @@
           "type": "Image",
           "caption": "Death isn't a single switch that shuts down your entire body at once. When your heart stops beating and your brain goes silent, trillions of cells inside you are still alive, desperately trying to keep themselves running. Death isn't a single moment, but a slow and surprisingly complex process that can last for weeks.\n\nWhat actually happens when you die? What makes death so mysterious, and which cells are the last survivors within your body? Watch our full video to find out!",
           "hashtags": [],
-          "likes": 8957,
-          "comments": 60,
+          "likes": 9144,
+          "comments": 61,
           "views": null,
           "timestamp": "2026-11-11T15:02:06.000Z"
         },
@@ -244,8 +244,8 @@
           "type": "Sidecar",
           "caption": "Our new sleep products just dropped! They're not only science-inspired but also extremely cozy ☁️✨\nSwipe for the full reveal! \n\nEvery purchase supports our channel and lets us make videos for free for everyone.\nThank you and … shhhh … have a very good night.",
           "hashtags": [],
-          "likes": 2583,
-          "comments": 17,
+          "likes": 2585,
+          "comments": 18,
           "views": null,
           "timestamp": "2026-11-10T15:03:17.000Z"
         },
@@ -255,8 +255,8 @@
           "type": "Video",
           "caption": "From bread and yogurt to frozen vegetables, most of us eat processed food every day. The real story is more complicated than “processed = bad”, and some processing can even make food safer and more nutritious.",
           "hashtags": [],
-          "likes": 39501,
-          "comments": 981,
+          "likes": 39589,
+          "comments": 982,
           "views": null,
           "timestamp": "2026-11-08T15:01:44.000Z"
         },
@@ -266,7 +266,7 @@
           "type": "Sidecar",
           "caption": "In 1534, a radical religious movement took control of the German city of Münster, promising to create a paradise on Earth where everyone would be equal and free. But under the rule of self-proclaimed prophets, that dream quickly turned into a nightmare of forced marriages, religious fanaticism and brutal executions.\n\nHow did a movement built on freedom become a terrifying dictatorship? Who was Jan van Leiden, how did he crown himself as a king of God's chosen city, and what finally brought Münst",
           "hashtags": [],
-          "likes": 18065,
+          "likes": 18068,
           "comments": 117,
           "views": null,
           "timestamp": "2026-11-05T15:02:44.000Z"
@@ -288,7 +288,7 @@
           "type": "Video",
           "caption": "So, which one are you?",
           "hashtags": [],
-          "likes": 9793,
+          "likes": 9807,
           "comments": 159,
           "views": null,
           "timestamp": "2026-11-01T15:01:41.000Z"
@@ -299,7 +299,7 @@
           "type": "Image",
           "caption": "Back in 2018, Philipp Dettmer, the founder of kurzgesagt, was being treated for a stage 3 B testicular cancer. This was a very serious situation, but it is not a sad story! In fact, going through chemotherapy was one of the most interesting experiences of his life. He was treated with Cisplatin, which, in a nutshell, put his body through a controlled medical violence. This toxic chemotherapy agent is a hero and a villain of this story, but it absolutely saved his life. \n\nSo what exactly is Cispl",
           "hashtags": [],
-          "likes": 52885,
+          "likes": 52884,
           "comments": 172,
           "views": null,
           "timestamp": "2026-10-27T15:05:25.000Z"
@@ -310,7 +310,7 @@
           "type": "Video",
           "caption": "Let's steal a new moon! What if Earth could swap its Moon for an even better one? From volcanic Io to methane-soaked Titan, the Solar System offers some really tempting alternatives. But maybe our Moon is already perfect as is...",
           "hashtags": [],
-          "likes": 6287,
+          "likes": 6299,
           "comments": 46,
           "views": null,
           "timestamp": "2026-10-25T15:01:44.000Z"
@@ -321,13 +321,13 @@
           "type": "Image",
           "caption": "In the early 19th century, Shaka Zulu transformed a small chiefdom in Southern Africa into one of the region’s most powerful kingdoms. He was once an exiled child, but ultimately he rose through the ranks of a powerful army, claimed his father's throne, and finally, transformed the Zulu into a military force.\n\nHow did Shaka turn a small chiefdom into a powerful kingdom? What made his armies so successful, and how did the ruler who built the Zulu Kingdom ultimately bring about his own downfall? W",
           "hashtags": [],
-          "likes": 5575,
+          "likes": 5576,
           "comments": 22,
           "views": null,
           "timestamp": "2026-10-23T14:01:43.000Z"
         }
       ],
-      "engagementRate": 0.94
+      "engagementRate": 0.95
     },
     {
       "handle": "spacefacts.ig",
@@ -890,7 +890,7 @@
             "sciencefacts",
             "excellent"
           ],
-          "likes": 39,
+          "likes": 38,
           "comments": 0,
           "views": null,
           "timestamp": "2020-03-24T00:53:07.000Z"
@@ -962,7 +962,7 @@
           "timestamp": "2020-03-16T09:25:02.000Z"
         }
       ],
-      "engagementRate": 14.91
+      "engagementRate": 14.84
     },
     {
       "handle": "space.ifacts",
@@ -977,19 +977,85 @@
     {
       "handle": "earthpix",
       "fullName": "EarthPix 🌎 Travel",
-      "followers": 22178237,
+      "followers": 22176820,
       "following": 38,
-      "postsCount": 11990,
+      "postsCount": 11996,
       "bio": "Discover the most incredible experiences from around the world 🌎✈️ Business: info@damiermedia.com",
       "recentPosts": [
+        {
+          "id": "4037812933664551314",
+          "url": "https://www.instagram.com/p/DgJMXhMjbGS/",
+          "type": "Sidecar",
+          "caption": "Would you hold this stare? 👀⁠\n⁠\nMeet the shoebill, a bird found in the swamps and wetlands of East and Central Africa. Named for its huge, shoe-shaped bill, it can stand up to about 5 feet tall. Shoebills are known for standing almost perfectly still for long stretches while they wait to catch fish like lungfish.⁠\n⁠\nTheir slow movements and serious expression have earned them a reputation as one of the most dinosaur-like birds alive.⁠\n⁠\nBy: @jainymariak",
+          "hashtags": [],
+          "likes": 2854,
+          "comments": 20,
+          "views": null,
+          "timestamp": "2026-11-25T00:00:36.000Z"
+        },
+        {
+          "id": "4037782842988718884",
+          "url": "https://www.instagram.com/p/DgJFhpEgmsk/",
+          "type": "Video",
+          "caption": "What a view! 🦩 A whole gathering of flamingos in Aktau, Kazakhstan, such a beautiful sight and a rare moment to witness in nature. ⁠\n⁠\n🎥: @usen_0ff",
+          "hashtags": [],
+          "likes": 39126,
+          "comments": 408,
+          "views": null,
+          "timestamp": "2026-11-24T23:03:23.000Z"
+        },
+        {
+          "id": "4037752821772702953",
+          "url": "https://www.instagram.com/p/DgI-sxol9Tp/",
+          "type": "Sidecar",
+          "caption": "Did you know every rainbow is actually a full circle? 🌈⁠\n⁠\nFrom the ground, we usually only see an arc because the horizon hides the bottom half. But from high up, with the sun behind you and rain in front of you, the whole circle can appear.⁠\n⁠\nHad you ever seen a rainbow as a full circle before? ⁠\n⁠\nBy: @bastianw.de",
+          "hashtags": [],
+          "likes": 2058,
+          "comments": 20,
+          "views": null,
+          "timestamp": "2026-11-24T22:01:14.000Z"
+        },
+        {
+          "id": "4037693593259609118",
+          "url": "https://www.instagram.com/p/DgIxO4yHAwe/",
+          "type": "Sidecar",
+          "caption": "The Highland cows of Scotland might be the fluffiest, cutest cows you’ll ever see 🐮⁠\n⁠\nOriginally from the Scottish Highlands and islands, they’re built for wild weather, with a shaggy double coat that keeps them warm and dry. ⁠\n⁠\nThat long fringe over their eyes is called a “dossan,” and it helps protect them from wind and rain. ⁠\n⁠\nAren't they adorable? 😍⁠\n⁠\nBy: @thefarmatglenwood @cyrusridgefarm⁠",
+          "hashtags": [],
+          "likes": 3788,
+          "comments": 15,
+          "views": null,
+          "timestamp": "2026-11-24T20:03:50.000Z"
+        },
+        {
+          "id": "4037661824351449109",
+          "url": "https://www.instagram.com/p/DgIqAlrn7AV/",
+          "type": "Video",
+          "caption": "A beer lover’s dream destination! 🍻⁠\nChina is home to what’s said to be the world’s largest beer museum, featuring over 10,000 beers from more than 100 countries. ⁠\n⁠\nAnd it’s not just the collection that makes it worth visiting, the architecture and design are a sight to see on their own!⁠\n🎥: @jomarbenschop",
+          "hashtags": [],
+          "likes": 7624,
+          "comments": 36,
+          "views": null,
+          "timestamp": "2026-11-24T19:03:27.000Z"
+        },
+        {
+          "id": "4037633301522919316",
+          "url": "https://www.instagram.com/p/DgIjhhuj6-U/",
+          "type": "Sidecar",
+          "caption": "@hifromalix paired her videos with iconic paintings by Van Gogh, Monet, Munch, and more, and the resemblance is uncanny. Most of these paintings show places like Arles, London, and New York, yet these real-life scenes mirror them almost perfectly ✨.⁠\n⁠\nWhich one is your favorite?",
+          "hashtags": [],
+          "likes": 4907,
+          "comments": 18,
+          "views": null,
+          "timestamp": "2026-11-24T18:03:57.000Z"
+        },
         {
           "id": "4037088125293933781",
           "url": "https://www.instagram.com/p/DgGnkKzF7TV/",
           "type": "Sidecar",
           "caption": "Photographer @hashtagalek captured Warsaw's Saxon Garden from high above on a foggy fall day. First opened to the public in 1727, it's often called one of the oldest public parks in Poland. ⁠\n⁠\nIts centuries-old trees, glowing red below, have witnessed many moments in the city's history, including celebrations of Poland's independence.",
           "hashtags": [],
-          "likes": 4684,
-          "comments": 28,
+          "likes": 6308,
+          "comments": 33,
           "views": null,
           "timestamp": "2026-11-24T00:00:32.000Z"
         },
@@ -999,8 +1065,8 @@
           "type": "Video",
           "caption": "There’s something about seeing the Northern Lights that never gets old. ⁠\nSuch a beautiful sight, almost unreal to watch. Definitely one of those things everyone should experience at least once!⁠\n⁠\n🎥: @louischarlesbuyck",
           "hashtags": [],
-          "likes": 33220,
-          "comments": 200,
+          "likes": 43600,
+          "comments": 260,
           "views": null,
           "timestamp": "2026-11-23T23:03:17.000Z"
         },
@@ -1010,8 +1076,8 @@
           "type": "Sidecar",
           "caption": "Dragonflies can move all four wings independently, so they can hover, change direction in an instant, and even fly backward.⁠ ⁠\n⁠\nIn these specific macro shots, you can see the delicate network of veins that keeps each wing of the dragonfly light and strong. 😍⁠\n⁠\nWhich shot is your favorite? ⁠\n⁠\nBy: @shyamli_macro",
           "hashtags": [],
-          "likes": 7854,
-          "comments": 42,
+          "likes": 9866,
+          "comments": 51,
           "views": null,
           "timestamp": "2026-11-23T22:01:11.000Z"
         },
@@ -1021,8 +1087,8 @@
           "type": "Video",
           "caption": "Looking for a little luck in love while in Venice? ⁠\nLegend has it that rubbing a certain corner of the Church of Santa Maria dei Miracoli will bring good fortune and help you get married within a year. ⁠\n⁠\nWould you give it a try? ⁠\n🎥: @aleksadivitkina",
           "hashtags": [],
-          "likes": 5226,
-          "comments": 65,
+          "likes": 6324,
+          "comments": 83,
           "views": null,
           "timestamp": "2026-11-23T21:23:05.000Z"
         },
@@ -1032,8 +1098,8 @@
           "type": "Sidecar",
           "caption": "During Galungan, one of the island's most important Hindu celebrations, families place tall, curved bamboo poles called penjor outside their homes. Each one is handmade and decorated with woven coconut leaves, flowers, rice, and fruit, creating arches that line village roads across the island.⁠\n⁠\nGalungan celebrates the victory of good over evil, and it's believed to be a time when ancestral spirits return to visit their families. The penjor are offerings of gratitude, and many stay up for weeks",
           "hashtags": [],
-          "likes": 2104,
-          "comments": 18,
+          "likes": 2489,
+          "comments": 22,
           "views": null,
           "timestamp": "2026-11-23T20:00:50.000Z"
         },
@@ -1043,88 +1109,57 @@
           "type": "Video",
           "caption": "Such an interesting way to see how things have evolved! ⁠\nBefore the dirham, everyday goods and natural products were used as a form of currency in Morocco. ⁠\n⁠\nSome of those same products are still used today in traditional remedies. A little glimpse into how the past connects with everyday life today.⁠\n⁠\n🎥: @tarik_belasri",
           "hashtags": [],
-          "likes": 2563,
-          "comments": 27,
+          "likes": 3110,
+          "comments": 33,
           "views": null,
           "timestamp": "2026-11-23T19:03:21.000Z"
-        },
-        {
-          "id": "4036907148827371130",
-          "url": "https://www.instagram.com/p/DgF-anVFyZ6/",
-          "type": "Sidecar",
-          "caption": "Photographer @aaron_pincus spotted a leopard known as the Donga Male sitting on a rock in the middle of a river. As the leopard prepared to make his final leap back to the riverbank, a large Nile crocodile suddenly lunged out of the water at him.⁠\n⁠\nEven in his old age, the leopard fought off the crocodile and leaped right over it to safety. The Donga Male has since passed away, and the photographer remembers him as a true fighter to the end.⁠\n⁠\nCan you believe how close that was?!",
-          "hashtags": [],
-          "likes": 13633,
-          "comments": 73,
-          "views": null,
-          "timestamp": "2026-11-23T18:01:16.000Z"
-        },
-        {
-          "id": "4036846682355575677",
-          "url": "https://www.instagram.com/p/DgFwqtihKt9/",
-          "type": "Video",
-          "caption": "Dubai Run, the world’s largest free community run, just set a new record. More than 310,000 people took over the Sheikh Zayed Road, the 14-lane motorway through the heart of Dubai. \n\nYou had families, seasoned athletes, first-timers and little ones, all moving together beneath Burj Khalifa and the city. Above them, jets painted the sky with colored smoke and paragliders drifted over the crowd. 🇦🇪✈️\n\nWhat made it so inspiring is that nobody was racing to win. Some ran, some jogged, some walked.",
-          "hashtags": [],
-          "likes": 6195,
-          "comments": 145,
-          "views": null,
-          "timestamp": "2026-11-23T16:00:06.000Z"
-        },
-        {
-          "id": "4036302930496183854",
-          "url": "https://www.instagram.com/p/DgD1CFKF94u/",
-          "type": "Sidecar",
-          "caption": "Sometimes the best moments are the simplest ones ✨⁠\n⁠\nAs the sun dipped low, this bear went for a swim, surrounded by water sparkling like glitter in the golden hour light.⁠\n⁠\nWould you call this the perfect evening swim? ⁠\n⁠\nBy: @justalittlelightphoto",
-          "hashtags": [],
-          "likes": 4846,
-          "comments": 16,
-          "views": null,
-          "timestamp": "2026-11-22T22:00:47.000Z"
-        },
-        {
-          "id": "4036284217029198907",
-          "url": "https://www.instagram.com/p/DgDwxw4ioQ7/",
-          "type": "Video",
-          "caption": "A peaceful afternoon in the Faroe Islands, where dramatic cliffs rise above the ocean and nature takes center stage. 🌊⛰️ ⁠\n@haydlynch captures the beauty of these three towering rock formations standing against the endless horizon, surrounded by the wild landscapes that make these islands so unforgettable.⁠\n⁠\nSometimes, the best travel moments are the quiet ones.",
-          "hashtags": [],
-          "likes": 6514,
-          "comments": 34,
-          "views": null,
-          "timestamp": "2026-11-22T21:25:35.000Z"
-        },
-        {
-          "id": "4036242607026178036",
-          "url": "https://www.instagram.com/p/DgDnUQjF4f0/",
-          "type": "Sidecar",
-          "caption": "Photographer @zayyarlin84 captures the timeless side of Myanmar, from golden sunrises over the ancient temples of Bagan to the traditions of Inle Lake and everyday life in Mandalay. In his photos, farmers work the fields as dust glows in the morning light, and portraits reveal faces full of character and stories.⁠\n⁠\nEvery image feels like a quiet glimpse into a way of life that has endured for generations.⁠\n⁠\nWhich photo speaks to you the most?",
-          "hashtags": [],
-          "likes": 6063,
-          "comments": 38,
-          "views": null,
-          "timestamp": "2026-11-22T20:01:05.000Z"
-        },
-        {
-          "id": "4036212231196841116",
-          "url": "https://www.instagram.com/p/DgDgaO2kxSc/",
-          "type": "Video",
-          "caption": "Drink it, smash it, repeat! 🍸⁠\nThat's the idea behind this NYC bar, where breaking things is part of the fun. Who knew letting off some steam could look this satisfying? ⁠\n⁠\n🎥: @elisaaleonee",
-          "hashtags": [],
-          "likes": 3325,
-          "comments": 32,
-          "views": null,
-          "timestamp": "2026-11-22T19:03:16.000Z"
         }
       ],
-      "engagementRate": 0.04
+      "engagementRate": 0.05
     },
     {
       "handle": "natgeo",
       "fullName": "National Geographic",
-      "followers": 267624490,
+      "followers": 267420107,
       "following": 195,
-      "postsCount": 32206,
+      "postsCount": 32209,
       "bio": "Step into wonder and find your inner explorer with National Geographic 🌎",
       "recentPosts": [
+        {
+          "id": "4037325805764182047",
+          "url": "https://www.instagram.com/p/DgHdm3_F4Af/",
+          "type": "Image",
+          "caption": "Some of the Bible's best-known stories are gaining new historical context as archaeologists uncover long-hidden evidence. Across ancient cities, early Christian sites, and centuries-old manuscripts—including recovered traces of the Apostle Paul's letters—six new discoveries shed light on early church history.\n\nLearn more about the latest archaeological breakthroughs at the link in bio. \n\nPhotograph by Khalil Hamra/Ap Photo",
+          "hashtags": [],
+          "likes": 5959,
+          "comments": 199,
+          "views": null,
+          "timestamp": "2026-11-25T02:00:02.000Z"
+        },
+        {
+          "id": "4037787067701342133",
+          "url": "https://www.instagram.com/p/DgJGfHpAS-1/",
+          "type": "Video",
+          "caption": "Much of the land in Cape Froward, Chile, is untamed—and it's set to remain that way when it becomes the 19th national park in Patagonia’s 1,700-mile Route of Parks by the end of 2027. Situated at the southernmost tip of mainland South America, the region offers visitors a chance to learn about the region’s whaling history and the native Kawésqar people as they explore untouched wildness. \n\nWhere do you want to go in 2027? Nat Geo’s #BestOfTheWorld 2027 picks are here and feature iconic destinati",
+          "hashtags": [
+            "BestOfTheWorld"
+          ],
+          "likes": 37603,
+          "comments": 137,
+          "views": null,
+          "timestamp": "2026-11-24T23:09:51.000Z"
+        },
+        {
+          "id": "4037609095776247542",
+          "url": "https://www.instagram.com/p/DgIeBSXoR72/",
+          "type": "Sidecar",
+          "caption": "In one of National Geographic’s Pictures of the Year 2026, Nat Geo photographer Diego López Calvín (@solarigrafia) used a pinhole camera to capture the sun’s trajectory over the course of six months near the Chankillo Archaeoastronomical Complex in western Peru, which was built by a pre-Inca civilization around the third century B.C. López Calvín calls his prints solarigraphs, and he sees this image as a visual representation of the work astronomers were doing at Chankillo long ago.\n\nNational Ge",
+          "hashtags": [],
+          "likes": 15101,
+          "comments": 121,
+          "views": null,
+          "timestamp": "2026-11-24T17:15:33.000Z"
+        },
         {
           "id": "4036841673770622600",
           "url": "https://www.instagram.com/p/DgFvh07l16I/",
@@ -1133,8 +1168,8 @@
           "hashtags": [
             "PhotoArk"
           ],
-          "likes": 7318,
-          "comments": 31,
+          "likes": 19332,
+          "comments": 75,
           "views": null,
           "timestamp": "2026-11-24T11:00:01.000Z"
         },
@@ -1144,8 +1179,8 @@
           "type": "Image",
           "caption": "Can an ice bath really help you lose weight, keep you mentally sharp, and speed up your post-workout recovery? Mounting research is throwing water on those claims.\n\nFind out what experts have learned about the benefits and risks of cold plunges at the link in bio\n\nPhotograph by Jonas Rönnbro, Alamy",
           "hashtags": [],
-          "likes": 13281,
-          "comments": 760,
+          "likes": 19598,
+          "comments": 1183,
           "views": null,
           "timestamp": "2026-11-24T01:00:01.000Z"
         },
@@ -1155,8 +1190,8 @@
           "type": "Video",
           "caption": "Turns out, magic runs in the family—even in the wild! ✨🐾 @haileesteinfeld reveals the real-life abilities and survival secrets animal mothers pass to their young, from sharp hunting skills to unique calls. \n\nSee Disney’s Hexed in theaters Wednesday and explore more wild wonders in Nat Geo titles streaming on @DisneyPlus.",
           "hashtags": [],
-          "likes": 14713,
-          "comments": 62,
+          "likes": 18270,
+          "comments": 68,
           "views": null,
           "timestamp": "2026-11-23T23:09:48.000Z"
         },
@@ -1166,8 +1201,8 @@
           "type": "Sidecar",
           "caption": "Pilgrims take part in the Qoyllur Riti, an annual trek partway up a mountain in the Peruvian Andes, to worship the Colque Punku Glacier. Nat Geo photographer @angelaponce_photo photographed some of the tens of thousands of people who hike up Sinakara as part of a ritual that blends Catholicism with the ancestral veneration of an Apu, an Andean mountain spirit.\n\nNational Geographic photographers ventured to places far and wide to capture the year’s most fascinating images. Out of millions of phot",
           "hashtags": [],
-          "likes": 46432,
-          "comments": 178,
+          "likes": 58582,
+          "comments": 211,
           "views": null,
           "timestamp": "2026-11-23T20:02:08.000Z"
         },
@@ -1177,8 +1212,8 @@
           "type": "Sidecar",
           "caption": "Taking incredible photographs, like the 2026 Pictures of the Year, requires patience and preparation. National Geographic photographers go to great lengths to make sure that they—and their cameras—are in the right places at the right times to capture the year’s most fascinating images.\n\nSee all of the Pictures of the Year at the link in bio.\n\nPhotograph 1 by @prakashmatada, photograph 2 by @chrisburkard, photograph 3 by @paoloverzone, photograph 4 by @jaimerojo\n\nReal places. Real people. Real Mo",
           "hashtags": [],
-          "likes": 18522,
-          "comments": 83,
+          "likes": 21158,
+          "comments": 92,
           "views": null,
           "timestamp": "2026-11-23T14:30:06.000Z"
         },
@@ -1188,8 +1223,8 @@
           "type": "Sidecar",
           "caption": "In this image from our Pictures of the Year 2026, Nat Geo photographer @brentstirton captured Frankie and Joey Druffel playing among the compost mounds on their family’s farm. Their dad, Allen, uses modernized herbicide- and pesticide-free farming methods—drawing from the practices of his great-great-grandfather—and has implemented soil restoration techniques to quell weeds and add nutrients without chemicals. By combining generations of agricultural knowledge with innovative practices, Allen is",
           "hashtags": [],
-          "likes": 33031,
-          "comments": 94,
+          "likes": 34695,
+          "comments": 96,
           "views": null,
           "timestamp": "2026-11-22T17:00:00.000Z"
         },
@@ -1201,8 +1236,8 @@
           "hashtags": [
             "HostilePlanet"
           ],
-          "likes": 19859,
-          "comments": 124,
+          "likes": 20567,
+          "comments": 128,
           "views": null,
           "timestamp": "2026-11-22T11:03:49.000Z"
         },
@@ -1215,8 +1250,8 @@
             "PerpetualPlanet",
             "ExpeditionSavingOurSeas"
           ],
-          "likes": 14661,
-          "comments": 58,
+          "likes": 15285,
+          "comments": 62,
           "views": null,
           "timestamp": "2026-11-21T22:05:42.000Z"
         },
@@ -1226,45 +1261,10 @@
           "type": "Video",
           "caption": "Who says the fun has to follow a straight line? Get your Scorpion Wall Crawler moving and design your own tracks for a whole new way to play!\n\nAvailable now on Amazon at the link in bio.",
           "hashtags": [],
-          "likes": 2793,
-          "comments": 24,
+          "likes": 2877,
+          "comments": 25,
           "views": null,
           "timestamp": "2026-11-21T20:00:02.000Z"
-        },
-        {
-          "id": "4034744866676605882",
-          "url": "https://www.instagram.com/p/Df-SxRJlwO6/",
-          "type": "Sidecar",
-          "caption": "In this image from our Pictures of the Year 2026, Nat Geo photographer @amytoensing photographed 79-year-old Bente Brekke Kampevold foraging for chanterelles in the woods of western Norway. Several times a week, rain or shine, Bente heads into the forest to hunt for mushrooms. She believes sticking to a routine is one of the secrets to good health in later life. \n\nNational Geographic photographers ventured to places far and wide to capture the year’s most fascinating images. Out of millions of p",
-          "hashtags": [],
-          "likes": 26011,
-          "comments": 78,
-          "views": null,
-          "timestamp": "2026-11-21T17:00:03.000Z"
-        },
-        {
-          "id": "4034884534037361631",
-          "url": "https://www.instagram.com/p/Df-yhshA7Pf/",
-          "type": "Video",
-          "caption": "@tanyabadillo offers a beautiful tribute to the person who inspired her the most.\n\nCatch the full #NatGeo9 interview with Tanya, part of the Creator Cohort, on the Nat Geo YouTube channel at the link in bio.",
-          "hashtags": [
-            "NatGeo9"
-          ],
-          "likes": 3192,
-          "comments": 77,
-          "views": null,
-          "timestamp": "2026-11-20T23:03:37.000Z"
-        },
-        {
-          "id": "4034729765890404977",
-          "url": "https://www.instagram.com/p/Df-PVhcl7Jx/",
-          "type": "Sidecar",
-          "caption": "Photos by @carltonward | The Bahamas is home to more than 100 bird species, 200 plant species, and other unique native animals, including the 5 unique animal ambassadors at Disney Lookout Cay at Lighthouse Point. Disney Imagineers worked alongside Disney’s Animals, Science and Environment and local conservation experts to protect the natural beauty at Disney Cruise Line’s island destinations.\n\nPhoto 1: A land crab, one of many found across the Bahamas\nPhoto 2: A curly-tailed lizard on a tree\nPho",
-          "hashtags": [],
-          "likes": 27671,
-          "comments": 82,
-          "views": null,
-          "timestamp": "2026-11-20T18:30:02.000Z"
         }
       ],
       "engagementRate": 0.01
@@ -1272,11 +1272,27 @@
     {
       "handle": "bbcearth",
       "fullName": "BBC Earth",
-      "followers": 10853866,
+      "followers": 10850823,
       "following": 416,
-      "postsCount": 7571,
+      "postsCount": 7572,
       "bio": "A window to our world 🌎\nThis is a commercial channel from BBC Studios.",
       "recentPosts": [
+        {
+          "id": "4037541148144845363",
+          "url": "https://www.instagram.com/p/DgIOkhNMkIz/",
+          "type": "Video",
+          "caption": "@jadethirlwall really goes through all the emotions with this one 😂\n \nDiscover more of ocean’s weird and wonderful wildlife in Blue Planet III. Find out where to watch all episodes via the link in our bio.\n \n#BluePlanet3 #DavidAttenborough #JADE #Ocean",
+          "hashtags": [
+            "BluePlanet3",
+            "DavidAttenborough",
+            "JADE",
+            "Ocean"
+          ],
+          "likes": 2283,
+          "comments": 25,
+          "views": null,
+          "timestamp": "2026-11-24T15:00:03.000Z"
+        },
         {
           "id": "4036818800434748253",
           "url": "https://www.instagram.com/p/DgFqU-eiBtd/",
@@ -1287,8 +1303,8 @@
             "BluePlanet3",
             "DavidAttenborough"
           ],
-          "likes": 4749,
-          "comments": 24,
+          "likes": 5365,
+          "comments": 30,
           "views": null,
           "timestamp": "2026-11-23T15:05:24.000Z"
         },
@@ -1303,8 +1319,8 @@
             "UnderwaterFashion",
             "Hats"
           ],
-          "likes": 192444,
-          "comments": 1699,
+          "likes": 210799,
+          "comments": 1853,
           "views": null,
           "timestamp": "2026-11-22T21:00:03.000Z"
         },
@@ -1318,8 +1334,8 @@
             "PorcelainCrabs",
             "BehindTheScenes"
           ],
-          "likes": 34151,
-          "comments": 163,
+          "likes": 34801,
+          "comments": 167,
           "views": null,
           "timestamp": "2026-11-21T15:02:47.000Z"
         },
@@ -1334,8 +1350,8 @@
             "Hunting",
             "SeaLion"
           ],
-          "likes": 18147,
-          "comments": 297,
+          "likes": 18652,
+          "comments": 304,
           "views": null,
           "timestamp": "2026-11-20T15:00:14.000Z"
         },
@@ -1349,8 +1365,8 @@
             "DavidAttenborough",
             "BehindTheScenes"
           ],
-          "likes": 55398,
-          "comments": 336,
+          "likes": 56714,
+          "comments": 347,
           "views": null,
           "timestamp": "2026-11-19T15:00:04.000Z"
         },
@@ -1364,7 +1380,7 @@
             "DavidAttenborough",
             "Christmas"
           ],
-          "likes": 3966,
+          "likes": 4032,
           "comments": 25,
           "views": null,
           "timestamp": "2026-11-18T18:00:07.000Z"
@@ -1375,8 +1391,8 @@
           "type": "Sidecar",
           "caption": "When 200 million porcelain crabs gather off the coast of Chile, something extraordinary happens. 🦀\n\nFilmed for the first time in Blue Planet III, these tiny crustaceans were seen forming orderly lines to feed, revealing a remarkable behaviour previously unknown to science.\n\nRead the full article, featuring interviews with Blue Planet III producer-director @joannahaley_tv and marine scientists @ivanhinojo and @drstevesimpson , via the link in our bio.",
           "hashtags": [],
-          "likes": 39521,
-          "comments": 233,
+          "likes": 40172,
+          "comments": 235,
           "views": null,
           "timestamp": "2026-11-18T12:00:02.000Z"
         },
@@ -1386,8 +1402,8 @@
           "type": "Video",
           "caption": "A moment of calm, courtesy of the ocean 🫧\n\nImmerse yourself in the new Blue Planet III collection on Calm. Inspired by the beauty of our oceans, it’s designed to bring a little more calm to your everyday.\n\nExperience the collection on @Calm and find out where to watch on @BBCEarth.",
           "hashtags": [],
-          "likes": 6344,
-          "comments": 61,
+          "likes": 6423,
+          "comments": 63,
           "views": null,
           "timestamp": "2026-11-17T15:00:06.000Z"
         },
@@ -1402,7 +1418,7 @@
             "MarineLife",
             "DavidAttenborough"
           ],
-          "likes": 6255,
+          "likes": 6372,
           "comments": 27,
           "views": null,
           "timestamp": "2026-11-16T17:44:21.000Z"
@@ -1417,8 +1433,8 @@
             "BluePlanet3",
             "DavidAttenborough"
           ],
-          "likes": 9388,
-          "comments": 90,
+          "likes": 9500,
+          "comments": 92,
           "views": null,
           "timestamp": "2026-11-15T21:00:07.000Z"
         },
@@ -1433,37 +1449,22 @@
             "Intelligence",
             "DavidAttenborough"
           ],
-          "likes": 31681,
-          "comments": 100,
+          "likes": 32152,
+          "comments": 101,
           "views": null,
           "timestamp": "2026-11-14T16:03:17.000Z"
-        },
-        {
-          "id": "4029568662706950933",
-          "url": "https://www.instagram.com/p/Dfr51lisZMV/",
-          "type": "Video",
-          "caption": "When hundreds of millions of crabs move as one 🦀\n \nWith over 200 million porcelain crabs competing for a meal, finding a little personal space isn’t easy. But these tiny creatures have developed a fascinating way to work together, creating an underwater spectacle unlike anything you’ve seen before.\n \nBlue Planet III returns to uncover extraordinary new stories and lives hidden beneath our oceans. Click the link in our bio to find out where to watch the full series.\n \n#BluePlanet3 #PorcelainCrab",
-          "hashtags": [
-            "BluePlanet3",
-            "PorcelainCrabs",
-            "OceanWonders"
-          ],
-          "likes": 31645,
-          "comments": 409,
-          "views": null,
-          "timestamp": "2026-11-13T15:00:43.000Z"
         }
       ],
-      "engagementRate": 0.34
+      "engagementRate": 0.33
     }
   ],
   "ideas": [
     {
       "title": "Latest Trend Underwater",
-      "rationale": "Inspired by @bbcearth's post (192444 likes, 1699 comments) — adapt the angle for @quietlystrange09.",
+      "rationale": "Inspired by @bbcearth's post (210799 likes, 1853 comments) — adapt the angle for @quietlystrange09.",
       "handle": "bbcearth",
-      "likes": 192444,
-      "comments": 1699,
+      "likes": 210799,
+      "comments": 1853,
       "tags": [
         "BluePlanet3",
         "SeaUrchins",
@@ -1472,11 +1473,19 @@
       ]
     },
     {
+      "title": "Pilgrims Qoyllur Annual",
+      "rationale": "Inspired by @natgeo's post (58582 likes, 211 comments) — adapt the angle for @quietlystrange09.",
+      "handle": "natgeo",
+      "likes": 58582,
+      "comments": 211,
+      "tags": []
+    },
+    {
       "title": "Encounter Remember White",
-      "rationale": "Inspired by @bbcearth's post (55398 likes, 336 comments) — adapt the angle for @quietlystrange09.",
+      "rationale": "Inspired by @bbcearth's post (56714 likes, 347 comments) — adapt the angle for @quietlystrange09.",
       "handle": "bbcearth",
-      "likes": 55398,
-      "comments": 336,
+      "likes": 56714,
+      "comments": 347,
       "tags": [
         "BluePlanet3",
         "DavidAttenborough",
@@ -1485,56 +1494,44 @@
     },
     {
       "title": "Philipp Dettmer Founder",
-      "rationale": "Inspired by @kurzgesagt's post (52885 likes, 172 comments) — adapt the angle for @quietlystrange09.",
+      "rationale": "Inspired by @kurzgesagt's post (52884 likes, 172 comments) — adapt the angle for @quietlystrange09.",
       "handle": "kurzgesagt",
-      "likes": 52885,
+      "likes": 52884,
       "comments": 172,
       "tags": []
     },
     {
-      "title": "Pilgrims Qoyllur Annual",
-      "rationale": "Inspired by @natgeo's post (46432 likes, 178 comments) — adapt the angle for @quietlystrange09.",
-      "handle": "natgeo",
-      "likes": 46432,
-      "comments": 178,
+      "title": "There Something Seeing",
+      "rationale": "Inspired by @earthpix's post (43600 likes, 260 comments) — adapt the angle for @quietlystrange09.",
+      "handle": "earthpix",
+      "likes": 43600,
+      "comments": 260,
       "tags": []
     },
     {
       "title": "Bread Yogurt Frozen",
-      "rationale": "Inspired by @kurzgesagt's post (39501 likes, 981 comments) — adapt the angle for @quietlystrange09.",
+      "rationale": "Inspired by @kurzgesagt's post (39589 likes, 982 comments) — adapt the angle for @quietlystrange09.",
       "handle": "kurzgesagt",
-      "likes": 39501,
-      "comments": 981,
+      "likes": 39589,
+      "comments": 982,
       "tags": []
     },
     {
       "title": "Million Porcelain Crabs",
-      "rationale": "Inspired by @bbcearth's post (39521 likes, 233 comments) — adapt the angle for @quietlystrange09.",
+      "rationale": "Inspired by @bbcearth's post (40172 likes, 235 comments) — adapt the angle for @quietlystrange09.",
       "handle": "bbcearth",
-      "likes": 39521,
-      "comments": 233,
+      "likes": 40172,
+      "comments": 235,
       "tags": []
     },
     {
-      "title": "Another Office Covered",
-      "rationale": "Inspired by @bbcearth's post (34151 likes, 163 comments) — adapt the angle for @quietlystrange09.",
-      "handle": "bbcearth",
-      "likes": 34151,
-      "comments": 163,
-      "tags": [
-        "BluePlanet3",
-        "PorcelainCrabs",
-        "BehindTheScenes"
-      ]
-    },
-    {
-      "title": "There Something Seeing",
-      "rationale": "Inspired by @earthpix's post (33220 likes, 200 comments) — adapt the angle for @quietlystrange09.",
+      "title": "Whole Gathering Flamingos",
+      "rationale": "Inspired by @earthpix's post (39126 likes, 408 comments) — adapt the angle for @quietlystrange09.",
       "handle": "earthpix",
-      "likes": 33220,
-      "comments": 200,
+      "likes": 39126,
+      "comments": 408,
       "tags": []
     }
   ],
-  "featuredIdeaIndex": 0
+  "featuredIdeaIndex": 1
 }
