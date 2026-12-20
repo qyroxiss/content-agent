@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:35:01.626Z",
+  "generatedAt": "2026-12-20T09:41:44.868Z",
   "source": "apify/instagram-scraper (own account: manual fallback — Instagram blocks scraper access to this small account)",
   "own": {
     "handle": "quietlystrange09",
@@ -189,7 +189,7 @@
     {
       "handle": "kurzgesagt",
       "fullName": "Kurzgesagt - In a nutshell",
-      "followers": 1611141,
+      "followers": 1611158,
       "following": 692,
       "postsCount": 2385,
       "bio": "Sciency videos made with love, a lot of time and after effects.\nLinks to our videos, shop, website & more:",
@@ -200,8 +200,8 @@
           "type": "Image",
           "caption": "Winter is here and you need something to cuddle up and unwind with?\n\nLuckily, Star Birds is on a frosty discount! This is a special offer before the full release in 2027, and it will be available until Christmas! 🚀💫\n\nGrab your controller or a mouse, and help your feathered friends on their intergalactic mission! Find Star Birds on Steam!",
           "hashtags": [],
-          "likes": 402,
-          "comments": 3,
+          "likes": 483,
+          "comments": 5,
           "views": null,
           "timestamp": "2026-12-18T15:35:36.000Z"
         },
@@ -211,8 +211,8 @@
           "type": "Image",
           "caption": "In the 18th century, residents of the French region Gévaudan were no stranger to wolves. On average, there have been two attacks per month, though most weren't fatal. However, in the summer of 1764, this started changing. Attacks, often fatal, started occurring on a weekly basis, with various descriptions of a wolf-like beast circling around. Eventually it escalated it to the point even a king had to intervene.\n\nWhat is hiding behind the legend of the beast of Gévaudan? Was it truly a werewolf, ",
           "hashtags": [],
-          "likes": 2097,
-          "comments": 14,
+          "likes": 2318,
+          "comments": 18,
           "views": null,
           "timestamp": "2026-12-17T15:03:00.000Z"
         },
@@ -222,8 +222,8 @@
           "type": "Image",
           "caption": "Mupedzanyika is also known as \"The one who wipes out the land\". This retrovirus is one of the most effective killers, and unlike most other viruses, which try to avoid your immune system, it does the opposite. From being able to merge into your own DNA, to using your own cells to travel through your body, it uses a series of strategies to target, invade and attack your own immune system.\n\nSo, what exactly is Mupedzanyika? How and where did it first emerge, and what makes it such an incredibly ef",
           "hashtags": [],
-          "likes": 11345,
-          "comments": 55,
+          "likes": 11910,
+          "comments": 59,
           "views": null,
           "timestamp": "2026-12-15T15:02:44.000Z"
         },
@@ -233,8 +233,8 @@
           "type": "Video",
           "caption": "Let's build a secret moon base! Deep inside the Moon’s permanently shadowed craters lies a hidden treasure: ice. If we can harness it for water, fuel, and construction, these frozen, lightless pits could become the perfect place for humanity’s first permanent Moon base.",
           "hashtags": [],
-          "likes": 2253,
-          "comments": 37,
+          "likes": 2314,
+          "comments": 41,
           "views": null,
           "timestamp": "2026-12-13T15:01:18.000Z"
         },
@@ -244,7 +244,7 @@
           "type": "Video",
           "caption": "Which common ingredient in your kitchen is the deadliest? Sugar, salt, cinnamon, saffron... bananas?",
           "hashtags": [],
-          "likes": 14165,
+          "likes": 14294,
           "comments": 134,
           "views": null,
           "timestamp": "2026-12-06T15:00:42.000Z"
@@ -255,7 +255,7 @@
           "type": "Sidecar",
           "caption": "This is the most insider access we’ve ever given: take a peek into our creative process with our new Space Video Artbook ✨ \n\nLet us show you how we squeeze the largest things in existence, from black holes to giant stars, onto your screen. We dive into eight of our most iconic space videos with sketches, storyboards, annotated scripts, animation breakdowns, and interviews with the birbs who made it all happen.\n\nOh, and it also happens to look stunning on your shelf or coffee table! ✨\n\nEvery purc",
           "hashtags": [],
-          "likes": 1383,
+          "likes": 1385,
           "comments": 16,
           "views": null,
           "timestamp": "2026-12-05T15:01:28.000Z"
@@ -266,7 +266,7 @@
           "type": "Video",
           "caption": "We love seeing a nice overview of all the asteroids perfectly lined up one after another!\n\nExplore this and many more asteroids in Star Birds, which we developed together with our friends at @toukana_interactive! Get it now on Steam: https://kgs.link/starbirds",
           "hashtags": [],
-          "likes": 1318,
+          "likes": 1319,
           "comments": 20,
           "views": null,
           "timestamp": "2026-12-04T15:00:15.000Z"
@@ -277,7 +277,7 @@
           "type": "Image",
           "caption": "Despite its soft, blue look, Neptune is one of the scariest and most mysterious planets that we know of, and it may be much weirder than we thought. From oceans of fire and epic cloud canyons stretching for hundreds of kilometers, to its black ice core with a weird magnetic field that makes no sense at all, this planet might be hiding some of the greatest mysteries in our solar system!\n\nWhat makes Neptune so weird? What's hiding inside it, and could we even survive the trip to this planet to fin",
           "hashtags": [],
-          "likes": 8969,
+          "likes": 8991,
           "comments": 35,
           "views": null,
           "timestamp": "2026-12-02T15:00:43.000Z"
@@ -299,7 +299,7 @@
           "type": "Video",
           "caption": "How many organs can YOU live without? Turns out: More than we thought.",
           "hashtags": [],
-          "likes": 10540,
+          "likes": 10557,
           "comments": 74,
           "views": null,
           "timestamp": "2026-11-29T15:01:25.000Z"
@@ -310,7 +310,7 @@
           "type": "Image",
           "caption": "For centuries, the Moriori of the Chatham Islands followed a strict, sacred law: no matter the conflict, killing was forbidden. But this rule was put to the test when hundreds of Māori warriors arrived on their islands in 1835, armed and determined to claim their land.\n\nWhy did the Māori invaders turn against a peaceful society? Why did the Moriori refuse to fight back, and how did their story become twisted into a myth that survived for generations? Watch our latest Nightshift video to find out",
           "hashtags": [],
-          "likes": 7892,
+          "likes": 7891,
           "comments": 23,
           "views": null,
           "timestamp": "2026-11-26T15:02:07.000Z"
@@ -327,7 +327,7 @@
           "timestamp": "2026-11-25T15:01:10.000Z"
         }
       ],
-      "engagementRate": 0.33
+      "engagementRate": 0.34
     },
     {
       "handle": "spacefacts.ig",
@@ -977,19 +977,85 @@
     {
       "handle": "earthpix",
       "fullName": "EarthPix 🌎 Travel",
-      "followers": 22141925,
+      "followers": 22141348,
       "following": 36,
-      "postsCount": 12110,
+      "postsCount": 12116,
       "bio": "Discover the most incredible experiences from around the world 🌎✈️ Business: info@damiermedia.com",
       "recentPosts": [
+        {
+          "id": "4055901980684720472",
+          "url": "https://www.instagram.com/p/DhJdVzChBlY/",
+          "type": "Video",
+          "caption": "Could this be the most beautiful McDonald's in the world? 🌺🍟⁠\nPalm trees, island breeze, and that laid-back Hawaiian vibe make this one feel more like a beach resort than a fast-food stop. ⁠\n⁠\nAnd the menu gets a local twist too: think Spam, eggs, and rice for breakfast, plus tropical pies like haupia (coconut) and taro you won't find on the mainland. 🥥🌴⁠\n🎥: @mark_burstein",
+          "hashtags": [],
+          "likes": 24505,
+          "comments": 450,
+          "views": null,
+          "timestamp": "2026-12-19T23:03:14.000Z"
+        },
+        {
+          "id": "4055871933605741812",
+          "url": "https://www.instagram.com/p/DhJWgjhDAT0/",
+          "type": "Sidecar",
+          "caption": "Madrid-based photographer @snapnoevil has a talent for making the city's brutalist buildings look like they belong in the future. With dramatic skies and windows glowing in every color of the rainbow, these concrete towers look like something straight out of a sci-fi movie.⁠\n⁠\nBrutalism, known for its bold, raw concrete style, became popular in the mid-20th century, and Madrid still has plenty of striking examples.",
+          "hashtags": [],
+          "likes": 3405,
+          "comments": 30,
+          "views": null,
+          "timestamp": "2026-12-19T22:00:36.000Z"
+        },
+        {
+          "id": "4055841562997087415",
+          "url": "https://www.instagram.com/p/DhJPmmrtNy3/",
+          "type": "Video",
+          "caption": "On a Disney Cruise, as each family boards, the crew announces their name out loud, and everyone around bursts into cheers, applause, and big smiles. ⁠\nIt's the kind of welcome that makes you feel like the vacation has officially begun before you've even found your cabin. 🎉⁠\n⁠\n⁠\nHow would you react if a crowd cheered your name? 🙌⁠\n🎥: @givela",
+          "hashtags": [],
+          "likes": 5404,
+          "comments": 144,
+          "views": null,
+          "timestamp": "2026-12-19T21:03:12.000Z"
+        },
+        {
+          "id": "4055811572152229906",
+          "url": "https://www.instagram.com/p/DhJIyLiDWAS/",
+          "type": "Sidecar",
+          "caption": "Paris's Grand Palais has transformed into what's known as the world's largest indoor ice rink, with 2,700 m² of ice spread out beneath its iconic glass roof. ⁠\n⁠\nThis year, a giant moon hangs above the ice, and the decor embraces the look of the new HBO series Harry Potter and the Philosopher's Stone. ⁠\n⁠\nAfter dark, the rink turns into a winter party, with DJ sets, light shows, and immersive performances until 2:00 AM. ⁠\n⁠\nThe rink is open through January 6, 2027.⁠\n⁠\nBy: Le Grand Palais de Glac",
+          "hashtags": [],
+          "likes": 2447,
+          "comments": 14,
+          "views": null,
+          "timestamp": "2026-12-19T20:00:59.000Z"
+        },
+        {
+          "id": "4055781195844670546",
+          "url": "https://www.instagram.com/p/DhJB4JZB9RS/",
+          "type": "Video",
+          "caption": "She lost her husband to war, then built a business that changed her whole village. ⁠\nMeet Fahrije Hoti from Krusha e Madhe in Kosovo. Her husband went missing during the 1999 war, leaving her to raise her children alone in a village where many women had lost their husbands too. ⁠\n⁠\nSo she started making and selling ajvar, the beloved roasted red pepper spread, even though many people around her disapproved of women working. 🌶️⁠\nToday her cooperative gives jobs to women from her village, and her",
+          "hashtags": [],
+          "likes": 2068,
+          "comments": 267,
+          "views": null,
+          "timestamp": "2026-12-19T19:03:18.000Z"
+        },
+        {
+          "id": "4055751197017319948",
+          "url": "https://www.instagram.com/p/DhI7DmzlSoM/",
+          "type": "Sidecar",
+          "caption": "In her series \"Cholita Tenías Que Ser,\" Bolivian photographer @sarawayraphoto explores her connection to the cholas, the Indigenous women of the Bolivian Andes. They're known for their shawls, high-topped hats, and long, voluminous skirts called polleras.⁠\n⁠\nFor cholas, these clothes are much more than fashion. They're a symbol of identity and resistance, and the women who wear them have become cultural icons of empowerment across the region.",
+          "hashtags": [],
+          "likes": 7585,
+          "comments": 70,
+          "views": null,
+          "timestamp": "2026-12-19T18:00:44.000Z"
+        },
         {
           "id": "4055177244220787682",
           "url": "https://www.instagram.com/p/DhG4jfnBwvi/",
           "type": "Video",
           "caption": "Sub-zero temperatures, a frozen river, and one man who looks at it and thinks: \"perfect, time for a swim.\"⁠\nIn Dibër of Albania, locals call him Tarzan, and it's easy to see why. He breaks through the ice with his own hands, jumps straight into the freezing water, and then, as if that wasn't enough, starts working out in it. No wetsuit, no shivering, no complaints. ⁠\n⁠\nWould you dare to join him for even 10 seconds? ⏱️⁠\n🎥: @almacupi_histori_shqiptare",
           "hashtags": [],
-          "likes": 4958,
-          "comments": 358,
+          "likes": 8153,
+          "comments": 605,
           "views": null,
           "timestamp": "2026-12-18T23:03:20.000Z"
         },
@@ -999,8 +1065,8 @@
           "type": "Sidecar",
           "caption": "Under a UV flashlight, the tiny lichens growing on trees and rocks light up in shades of red, yellow, blue, and purple, turning ordinary surfaces into what looks like a glowing universe.⁠\n⁠\nLichens aren't parasites. They don't feed on the trees they grow on. Instead, they absorb water and nutrients from the air, rain, and their surroundings. Many species are also sensitive to air pollution, which makes them helpful indicators of air quality.⁠\n⁠\nBy: @barani_muthukumaran",
           "hashtags": [],
-          "likes": 1253,
-          "comments": 22,
+          "likes": 1922,
+          "comments": 25,
           "views": null,
           "timestamp": "2026-12-18T22:02:00.000Z"
         },
@@ -1010,8 +1076,8 @@
           "type": "Video",
           "caption": "Two climbs up Scotland's second-highest mountain, freezing wind, aching legs… and then, there it was. A snowy owl. 🦉❄️⁠\nThese Arctic beauties are incredibly rare in the UK, with only a tiny handful ever spotted here, so finding one in the Cairngorms is a once-in-a-lifetime moment.⁠\n⁠\nFun fact: snowy owls actually nested on Shetland for a few summers back in the 1960s and 70s, but since then they've only shown up as rare winter wanderers. ⁠\n🎥: @irrational_geographic",
           "hashtags": [],
-          "likes": 24720,
-          "comments": 378,
+          "likes": 39426,
+          "comments": 639,
           "views": null,
           "timestamp": "2026-12-18T21:03:20.000Z"
         },
@@ -1021,8 +1087,8 @@
           "type": "Sidecar",
           "caption": "In his series \"Jewellery From Another World,\" photographer @christianspencerphoto captures how some of the most dazzling hummingbird species seem to change color during and after a rainstorm.💎⁠\n⁠\nSome of the photos show the first raindrops of a storm glistening like tiny crystal balls on their feathers. The violet-capped woodnymph, usually green, blue, and violet, shimmers with every color of the rainbow, including shades that look like topaz and sapphire. The black-eared fairy, famous for its ",
           "hashtags": [],
-          "likes": 41975,
-          "comments": 224,
+          "likes": 79459,
+          "comments": 378,
           "views": null,
           "timestamp": "2026-12-18T20:00:59.000Z"
         },
@@ -1032,8 +1098,8 @@
           "type": "Video",
           "caption": "Hair so long it reaches the floor, and in this village, that's totally normal. 💇‍♀️⁠\nWelcome to Huangluo, a small village in the mountains of Guangxi, China, often called the \"Long Hair Village.\" ⁠\nThe Red Yao women here traditionally cut their hair just once in their lives, around the age of 18, and many grow it well past 1.5 meters. ⁠\n⁠\nTheir secret? Washing it in fermented rice water, a beauty tradition passed down for generations. 🍚💧⁠\n🎥: @rimma_zi",
           "hashtags": [],
-          "likes": 1554,
-          "comments": 52,
+          "likes": 2132,
+          "comments": 53,
           "views": null,
           "timestamp": "2026-12-18T19:03:29.000Z"
         },
@@ -1043,96 +1109,65 @@
           "type": "Sidecar",
           "caption": "In winter, Poland's Karkonosze, also known as the Giant Mountains, turn into a frozen wonderland. Snow and ice cover everything from the rocky peaks to the wooden fences, and on clear nights, the stars shine above the frosty landscape.⁠\n⁠\nStretching along the border between Poland and the Czech Republic, these mountains are known for their harsh winter weather, which coats the landscape in thick layers of ice and snow.⁠\n⁠\nBy: @karolnienartowicz",
           "hashtags": [],
-          "likes": 11679,
-          "comments": 186,
+          "likes": 16079,
+          "comments": 236,
           "views": null,
           "timestamp": "2026-12-18T18:01:35.000Z"
-        },
-        {
-          "id": "4053758078865095338",
-          "url": "https://www.instagram.com/p/DhB1364H7qq/",
-          "type": "Sidecar",
-          "caption": "@jordlg collected some spots around the world where you don't need a signal to fully enjoy them!⁠\n⁠\nNo notifications, no messages, no endless scrolling, just mountains, open skies, and time to actually enjoy what's in front of you.⁠\n⁠\nWhich photo is your favorite?",
-          "hashtags": [],
-          "likes": 8016,
-          "comments": 105,
-          "views": null,
-          "timestamp": "2026-12-17T00:00:46.000Z"
-        },
-        {
-          "id": "4053697669747431077",
-          "url": "https://www.instagram.com/p/DhBoI2gH9al/",
-          "type": "Sidecar",
-          "caption": "This exhibition in Shanghai is filled with hundreds of tiny vases, each made for a single flower. Called \"Tear Vase,\" the collection was created by designer Oscar Wang and Japanese flower artist Azuma Makoto.⁠\n⁠\nTogether, they fill the space with towers of color, and each flower-and-vase pairing becomes a little work of art.⁠\n⁠\nBy: @mroscarwang @azumamakoto",
-          "hashtags": [],
-          "likes": 9879,
-          "comments": 110,
-          "views": null,
-          "timestamp": "2026-12-16T22:00:45.000Z"
-        },
-        {
-          "id": "4053667346899131821",
-          "url": "https://www.instagram.com/p/DhBhPmJhd2t/",
-          "type": "Video",
-          "caption": "Thousands of glowing lanterns drifting into the night sky, and two people dancing beneath them like nobody else is around. 🏮💞⁠\n⁠\nThis is Yi Peng, the lantern festival of Northern Thailand, where people release paper lanterns into the sky to let go of bad luck and send their wishes up to the stars. ⁠\nAfter lighting their lantern together, this lovely couple couldn't help but celebrate the moment the best way they know how: with a little dance. ⁠\n🎥: @jr.joonior",
-          "hashtags": [],
-          "likes": 4341,
-          "comments": 87,
-          "views": null,
-          "timestamp": "2026-12-16T21:03:14.000Z"
-        },
-        {
-          "id": "4053637296456906631",
-          "url": "https://www.instagram.com/p/DhBaaTflreH/",
-          "type": "Sidecar",
-          "caption": "Every winter, gardeners at Kenrokuen Garden in Kanazawa, Japan, tie ropes from a tall pole at the center of each tree down to its branches. ⁠\n⁠\nThis tradition is called yukitsuri, or \"snow hanging,\" and it helps protect the branches from breaking under heavy snow.⁠\n⁠\nWhen the snow starts falling, these rope cones turn one of Japan's most famous gardens into a real-life winter wonderland.⁠\n⁠\nBy: @sawa4133",
-          "hashtags": [],
-          "likes": 7749,
-          "comments": 68,
-          "views": null,
-          "timestamp": "2026-12-16T20:00:47.000Z"
-        },
-        {
-          "id": "4053606935243476411",
-          "url": "https://www.instagram.com/p/DhBTgfaP027/",
-          "type": "Video",
-          "caption": "In Shanghai, your BBQ comes with a full show before it comes to your plate. 🍢🎪⁠\nThe only problem? Watching all this while your stomach is growling is pure torture. 😅⁠\n⁠\nAre you patient enough to wait for your plate, or would you be grabbing a skewer mid-show? 🥢⁠\n🎥: @momokomira",
-          "hashtags": [],
-          "likes": 2705,
-          "comments": 45,
-          "views": null,
-          "timestamp": "2026-12-16T19:03:27.000Z"
-        },
-        {
-          "id": "4053577082877054575",
-          "url": "https://www.instagram.com/p/DhBMuFOjQ5v/",
-          "type": "Sidecar",
-          "caption": "Every winter, Sambhar Lake in Rajasthan, India's largest inland salt lake, becomes home to thousands of flamingos. Not far from the city of Jaipur, this vast, shallow lake is surrounded by salt flats that stretch as far as the eye can see, and it's recognized as an internationally important wetland for birds.⁠\n⁠\nAs temperatures drop, flocks of migratory birds arrive to spend the season here, with flamingos being the biggest stars. ⁠\n⁠\nAnd as thousands of them move across the water together, they",
-          "hashtags": [],
-          "likes": 25814,
-          "comments": 172,
-          "views": null,
-          "timestamp": "2026-12-16T18:01:08.000Z"
         }
       ],
-      "engagementRate": 0.06
+      "engagementRate": 0.07
     },
     {
       "handle": "natgeo",
       "fullName": "National Geographic",
-      "followers": 267018349,
+      "followers": 267016457,
       "following": 195,
-      "postsCount": 32291,
+      "postsCount": 32294,
       "bio": "Step into wonder and find your inner explorer with National Geographic 🌎",
       "recentPosts": [
+        {
+          "id": "4055811513775093770",
+          "url": "https://www.instagram.com/p/DhJIxVKgPgK/",
+          "type": "Video",
+          "caption": "Rolling around in mud is more than just play for elephants—it's an important way to keep cool. Making this venture an important lesson for a young calf. 🐘\n\n#SecretsOfTheElephants is streaming on @DisneyPlus.",
+          "hashtags": [
+            "SecretsOfTheElephants"
+          ],
+          "likes": 17370,
+          "comments": 85,
+          "views": null,
+          "timestamp": "2026-12-19T20:01:41.000Z"
+        },
+        {
+          "id": "4055172455642984867",
+          "url": "https://www.instagram.com/p/DhG3dz5jHGj/",
+          "type": "Sidecar",
+          "caption": "You may know the story of their son, but do you know how Mary and Joseph became a couple?\n\nArranged to marry young, Mary and Joseph undertook a traditional two-stage Jewish wedding ceremony but, according to Biblical scholars, Mary became pregnant following the first part—called the erusin. Even though she was already betrothed, pregnancy outside of marriage could still be dangerous, leading to social and familial implications for both of them.\n\nSo, how did the young couple overcome this challen",
+          "hashtags": [],
+          "likes": 9303,
+          "comments": 449,
+          "views": null,
+          "timestamp": "2026-12-19T17:00:00.000Z"
+        },
+        {
+          "id": "4055630180977285985",
+          "url": "https://www.instagram.com/p/DhIfil1gRth/",
+          "type": "Video",
+          "caption": "El Niño is a recurring climate phenomenon that affects ocean temperatures and influences everything from rainfall to land temperatures. On December 9, many areas of the Pacific were more than 9 degrees Fahrenheit (5 degrees Celsius) warmer than average, according to data from NASA and NOAA. \n\nWatch how this powerful ocean pattern works and learn why some regions could experience wetter weather while others face unusual temperatures.",
+          "hashtags": [],
+          "likes": 10812,
+          "comments": 135,
+          "views": null,
+          "timestamp": "2026-12-19T14:02:17.000Z"
+        },
         {
           "id": "4055172399565130670",
           "url": "https://www.instagram.com/p/DhG3c_rDEuu/",
           "type": "Image",
           "caption": "Share a little knowledge this holiday season. 💛\n\nSubscribe at the link in bio.",
           "hashtags": [],
-          "likes": 4674,
-          "comments": 24,
+          "likes": 8191,
+          "comments": 37,
           "views": null,
           "timestamp": "2026-12-19T01:52:24.000Z"
         },
@@ -1144,8 +1179,8 @@
           "hashtags": [
             "PerpetualPlanet"
           ],
-          "likes": 5929,
-          "comments": 67,
+          "likes": 10844,
+          "comments": 106,
           "views": null,
           "timestamp": "2026-12-18T23:00:03.000Z"
         },
@@ -1157,8 +1192,8 @@
           "hashtags": [
             "BestOfTheWorld"
           ],
-          "likes": 9501,
-          "comments": 146,
+          "likes": 10735,
+          "comments": 168,
           "views": null,
           "timestamp": "2026-12-18T11:05:13.000Z"
         },
@@ -1170,7 +1205,7 @@
           "hashtags": [
             "PerpetualPlanet"
           ],
-          "likes": 26790,
+          "likes": 30407,
           "comments": 79,
           "views": null,
           "timestamp": "2026-12-17T21:10:26.000Z"
@@ -1183,8 +1218,8 @@
           "hashtags": [
             "PerpetualPlanet"
           ],
-          "likes": 36499,
-          "comments": 119,
+          "likes": 40881,
+          "comments": 133,
           "views": null,
           "timestamp": "2026-12-17T17:38:12.000Z"
         },
@@ -1194,8 +1229,8 @@
           "type": "Video",
           "caption": "To achieve his image for Pictures of the Year 2026, National Geographic Explorer and photographer @jaimerojo spent 140 hours in a cloud forest in Mexico’s El Triunfo Biosphere Reserve, waiting to capture this extraordinary bird in flight. Revered by the Aztec and Maya, the resplendent quetzal is known for its emerald plumage and spectacular tail, said to evoke the serpent god Quetzalcoatl.\n\nDiscover more at the link in bio.\n\nReal places. Real people. Real Moments. @ExploreCanada is proud to pres",
           "hashtags": [],
-          "likes": 83963,
-          "comments": 473,
+          "likes": 94077,
+          "comments": 506,
           "views": null,
           "timestamp": "2026-12-17T14:41:34.000Z"
         },
@@ -1207,7 +1242,7 @@
           "hashtags": [
             "PerpetualPlanet"
           ],
-          "likes": 9205,
+          "likes": 9618,
           "comments": 78,
           "views": null,
           "timestamp": "2026-12-16T20:07:04.000Z"
@@ -1220,8 +1255,8 @@
           "hashtags": [
             "PerpetualPlanet"
           ],
-          "likes": 8451,
-          "comments": 57,
+          "likes": 8788,
+          "comments": 58,
           "views": null,
           "timestamp": "2026-12-16T17:16:08.000Z"
         },
@@ -1233,47 +1268,10 @@
           "hashtags": [
             "PerpetualPlanet"
           ],
-          "likes": 40958,
-          "comments": 128,
+          "likes": 43344,
+          "comments": 130,
           "views": null,
           "timestamp": "2026-12-16T15:01:52.000Z"
-        },
-        {
-          "id": "4053068572036306801",
-          "url": "https://www.instagram.com/p/Dg_ZGRmhhdx/",
-          "type": "Video",
-          "caption": "Intelligent, graceful, and fabulous—this douc langur sure knew how to catch @joelsartore's attention 🧡\n\nWe’re celebrating 20 years of the National Geographic #PhotoArk, an audacious project documenting the world's incredible biodiversity and highlighting the importance of conservation through photography. Which animal do you want to see next?",
-          "hashtags": [
-            "PhotoArk"
-          ],
-          "likes": 17644,
-          "comments": 133,
-          "views": null,
-          "timestamp": "2026-12-16T14:00:03.000Z"
-        },
-        {
-          "id": "4053039398559599592",
-          "url": "https://www.instagram.com/p/Dg_Sdvrzsvo/",
-          "type": "Video",
-          "caption": "Think you know what an alpha is? Think again.\n\n#WolvesUpClose with @BertieGregory is now streaming on @DisneyPlus and @hulu.",
-          "hashtags": [
-            "WolvesUpClose"
-          ],
-          "likes": 58742,
-          "comments": 528,
-          "views": null,
-          "timestamp": "2026-12-16T11:00:20.000Z"
-        },
-        {
-          "id": "4052859914346792507",
-          "url": "https://www.instagram.com/p/Dg-pp5_D4Y7/",
-          "type": "Sidecar",
-          "caption": "Health-adjusted life expectancy—HALE—is a metric that takes the average life expectancy of a country’s population, then subtracts the average years lost to disabilities such as arthritis and dementia. Italy’s Marche region, Japan’s Kyoto Prefecture, Vestland County in the mountains of Norway, and Hawai‘i’s Kaua‘i County stand out as locations where people stay healthy for longer. How? People in these places adopt healthy behaviors that are almost completely automatic—and that benefit everyone, a",
-          "hashtags": [],
-          "likes": 40804,
-          "comments": 234,
-          "views": null,
-          "timestamp": "2026-12-15T23:00:00.000Z"
         }
       ],
       "engagementRate": 0.01
@@ -1281,8 +1279,8 @@
     {
       "handle": "bbcearth",
       "fullName": "BBC Earth",
-      "followers": 10877435,
-      "following": 419,
+      "followers": 10878244,
+      "following": 420,
       "postsCount": 7594,
       "bio": "A window to our world 🌎\nThis is a commercial channel from BBC Studios.",
       "recentPosts": [
@@ -1297,8 +1295,8 @@
             "Wildlife",
             "Nature"
           ],
-          "likes": 13328,
-          "comments": 65,
+          "likes": 18765,
+          "comments": 100,
           "views": null,
           "timestamp": "2026-12-18T17:07:02.000Z"
         },
@@ -1310,8 +1308,8 @@
           "hashtags": [
             "FixingThePlanet"
           ],
-          "likes": 7059,
-          "comments": 94,
+          "likes": 7966,
+          "comments": 111,
           "views": null,
           "timestamp": "2026-12-17T15:00:04.000Z"
         },
@@ -1325,8 +1323,8 @@
             "MolaMola",
             "DavidAttenborough"
           ],
-          "likes": 11041,
-          "comments": 59,
+          "likes": 12185,
+          "comments": 63,
           "views": null,
           "timestamp": "2026-12-16T15:00:05.000Z"
         },
@@ -1340,7 +1338,7 @@
             "DavidAttenborough",
             "Ocean"
           ],
-          "likes": 7203,
+          "likes": 7486,
           "comments": 39,
           "views": null,
           "timestamp": "2026-12-15T15:00:04.000Z"
@@ -1355,8 +1353,8 @@
             "Oceans",
             "Design"
           ],
-          "likes": 10411,
-          "comments": 49,
+          "likes": 10536,
+          "comments": 50,
           "views": null,
           "timestamp": "2026-12-13T15:00:07.000Z"
         },
@@ -1370,8 +1368,8 @@
             "DavidAttenborough",
             "MarineLife"
           ],
-          "likes": 58056,
-          "comments": 533,
+          "likes": 59901,
+          "comments": 540,
           "views": null,
           "timestamp": "2026-12-11T15:00:05.000Z"
         },
@@ -1385,7 +1383,7 @@
             "DavidAttenborough",
             "Ocean"
           ],
-          "likes": 17233,
+          "likes": 17446,
           "comments": 70,
           "views": null,
           "timestamp": "2026-12-10T12:00:03.000Z"
@@ -1400,8 +1398,8 @@
             "DavidAttenborough",
             "MarineLife"
           ],
-          "likes": 80759,
-          "comments": 462,
+          "likes": 81648,
+          "comments": 470,
           "views": null,
           "timestamp": "2026-12-09T15:00:05.000Z"
         },
@@ -1415,7 +1413,7 @@
             "BBCEarth",
             "FinWhales"
           ],
-          "likes": 7988,
+          "likes": 8084,
           "comments": 122,
           "views": null,
           "timestamp": "2026-12-07T18:00:10.000Z"
@@ -1431,7 +1429,7 @@
             "OceanGiants",
             "MarineConservation"
           ],
-          "likes": 8502,
+          "likes": 8628,
           "comments": 154,
           "views": null,
           "timestamp": "2026-12-06T21:00:03.000Z"
@@ -1446,8 +1444,8 @@
             "DavidAttenborough",
             "MarineLife"
           ],
-          "likes": 8141,
-          "comments": 111,
+          "likes": 8226,
+          "comments": 113,
           "views": null,
           "timestamp": "2026-12-05T15:00:05.000Z"
         },
@@ -1461,52 +1459,30 @@
             "DavidAttenborough",
             "MarineLife"
           ],
-          "likes": 20969,
-          "comments": 265,
+          "likes": 21164,
+          "comments": 266,
           "views": null,
           "timestamp": "2026-12-04T15:00:04.000Z"
         }
       ],
-      "engagementRate": 0.19
+      "engagementRate": 0.2
     }
   ],
   "ideas": [
     {
       "title": "Achieve Image Pictures",
-      "rationale": "Inspired by @natgeo's post (83963 likes, 473 comments) — adapt the angle for @quietlystrange09.",
+      "rationale": "Inspired by @natgeo's post (94077 likes, 506 comments) — adapt the angle for @quietlystrange09.",
       "handle": "natgeo",
-      "likes": 83963,
-      "comments": 473,
+      "likes": 94077,
+      "comments": 506,
       "tags": []
     },
     {
       "title": "Underwater Alter Swipe",
-      "rationale": "Inspired by @bbcearth's post (80759 likes, 462 comments) — adapt the angle for @quietlystrange09.",
+      "rationale": "Inspired by @bbcearth's post (81648 likes, 470 comments) — adapt the angle for @quietlystrange09.",
       "handle": "bbcearth",
-      "likes": 80759,
-      "comments": 462,
-      "tags": [
-        "BluePlanet3",
-        "DavidAttenborough",
-        "MarineLife"
-      ]
-    },
-    {
-      "title": "Think Alpha Think",
-      "rationale": "Inspired by @natgeo's post (58742 likes, 528 comments) — adapt the angle for @quietlystrange09.",
-      "handle": "natgeo",
-      "likes": 58742,
-      "comments": 528,
-      "tags": [
-        "WolvesUpClose"
-      ]
-    },
-    {
-      "title": "Raising Generation Leopard",
-      "rationale": "Inspired by @bbcearth's post (58056 likes, 533 comments) — adapt the angle for @quietlystrange09.",
-      "handle": "bbcearth",
-      "likes": 58056,
-      "comments": 533,
+      "likes": 81648,
+      "comments": 470,
       "tags": [
         "BluePlanet3",
         "DavidAttenborough",
@@ -1515,38 +1491,62 @@
     },
     {
       "title": "Series Jewellery Another",
-      "rationale": "Inspired by @earthpix's post (41975 likes, 224 comments) — adapt the angle for @quietlystrange09.",
+      "rationale": "Inspired by @earthpix's post (79459 likes, 378 comments) — adapt the angle for @quietlystrange09.",
       "handle": "earthpix",
-      "likes": 41975,
-      "comments": 224,
+      "likes": 79459,
+      "comments": 378,
       "tags": []
     },
     {
+      "title": "Raising Generation Leopard",
+      "rationale": "Inspired by @bbcearth's post (59901 likes, 540 comments) — adapt the angle for @quietlystrange09.",
+      "handle": "bbcearth",
+      "likes": 59901,
+      "comments": 540,
+      "tags": [
+        "BluePlanet3",
+        "DavidAttenborough",
+        "MarineLife"
+      ]
+    },
+    {
       "title": "Presented Rolex National",
-      "rationale": "Inspired by @natgeo's post (40958 likes, 128 comments) — adapt the angle for @quietlystrange09.",
+      "rationale": "Inspired by @natgeo's post (43344 likes, 130 comments) — adapt the angle for @quietlystrange09.",
       "handle": "natgeo",
-      "likes": 40958,
-      "comments": 128,
+      "likes": 43344,
+      "comments": 130,
       "tags": [
         "PerpetualPlanet"
       ]
     },
     {
-      "title": "Health Adjusted Expectancy",
-      "rationale": "Inspired by @natgeo's post (40804 likes, 234 comments) — adapt the angle for @quietlystrange09.",
-      "handle": "natgeo",
-      "likes": 40804,
-      "comments": 234,
+      "title": "Climbs Scotland Second",
+      "rationale": "Inspired by @earthpix's post (39426 likes, 639 comments) — adapt the angle for @quietlystrange09.",
+      "handle": "earthpix",
+      "likes": 39426,
+      "comments": 639,
       "tags": []
     },
     {
-      "title": "Every Winter Sambhar",
-      "rationale": "Inspired by @earthpix's post (25814 likes, 172 comments) — adapt the angle for @quietlystrange09.",
+      "title": "Could Beautiful Mcdonald",
+      "rationale": "Inspired by @earthpix's post (24505 likes, 450 comments) — adapt the angle for @quietlystrange09.",
       "handle": "earthpix",
-      "likes": 25814,
-      "comments": 172,
+      "likes": 24505,
+      "comments": 450,
       "tags": []
+    },
+    {
+      "title": "Remarkable Filming First",
+      "rationale": "Inspired by @bbcearth's post (21164 likes, 266 comments) — adapt the angle for @quietlystrange09.",
+      "handle": "bbcearth",
+      "likes": 21164,
+      "comments": 266,
+      "tags": [
+        "BluePlanet3",
+        "DavidAttenborough",
+        "MarineLife"
+      ]
     }
   ],
-  "featuredIdeaIndex": 1
+  "featuredIdeaIndex": 2
 }
